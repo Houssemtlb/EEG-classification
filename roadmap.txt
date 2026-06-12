@@ -1,0 +1,2 @@
+feature engineering : visualisation des donnees/ dissimilarite entre matrices/ connexions entre bandes a 50 et 20% / (noubliez pas le theta)
+pour regler le pb de desequilibre des classes : prendre 28 individus
